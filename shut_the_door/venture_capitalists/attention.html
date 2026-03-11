@@ -1,0 +1,53 @@
+<HTML>
+<HEAD>
+  <META NAME="GENERATOR" CONTENT="Adobe PageMill 3.0 Win">
+  <TITLE>Attention Venture Capitalists!</TITLE>
+</HEAD>
+<BODY BGCOLOR="#ffffff">
+
+<p id="tts-control" style="text-align:left; margin-bottom:1em;"><button id="tts-btn">Read it, jackass</button></p>
+<TABLE BORDER="0" CELLSPACING="2" CELLPADDING="0">
+  <TR>
+    <TD ALIGN="CENTER">
+    <P ALIGN=LEFT>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD> 
+    <TD ALIGN="CENTER">
+    <IMG SRC="door.jpg" ALT="girlart2.gif (7861 bytes)" WIDTH="133"
+    HEIGHT="111" NATURALSIZEFLAG="0" ALIGN="BOTTOM">
+</TD>
+  </TR>
+</TABLE><TABLE BORDER="0" WIDTH="389" CELLSPACING="2" CELLPADDING="0">
+  <TR>
+    <TD WIDTH="385">
+    <B><FONT SIZE="-1">Attention Venture Capitalists!</FONT></B></TD> 
+  </TR>
+</TABLE>
+
+<script>
+document.addEventListener("DOMContentLoaded",function(){var btn=document.getElementById("tts-btn");if(!btn)return;btn.onclick=function(){
+if(window.speechSynthesis.speaking){window.speechSynthesis.cancel();btn.textContent="Read it, jackass";return;}
+var clone=document.body.cloneNode(true);
+var remove=clone.querySelectorAll("#tts-control, script, .story-nav");for(var i=remove.length-1;i>=0;i--)if(remove[i].parentNode)remove[i].parentNode.removeChild(remove[i]);
+var links=clone.querySelectorAll("a[href*=\"index.html\"]");for(var i=0;i<links.length;i++)if(/back to home|next/i.test(links[i].textContent)){var p=links[i].parentNode;if(p&&p.parentNode)p.parentNode.removeChild(p);}
+var t=(clone.innerText||clone.textContent||"").replace(/\s+/g," ").trim();if(!t)return;
+var u=new SpeechSynthesisUtterance(t);u.onend=u.onerror=function(){btn.textContent="Read it, jackass";};
+btn.textContent="⏹ Stop";window.speechSynthesis.speak(u);};});
+</script>
+
+<p class="story-nav" style="text-align:center; margin-top:2em;">
+  <a href="#" id="back-link">← Back</a> &nbsp;|&nbsp; <a href="#" id="home-link">Home</a> &nbsp;|&nbsp; <a href="#" id="next-link">Next →</a>
+</p>
+<script src="../../stories.js"></script>
+<script>
+(function(){var segs=window.location.pathname.replace(/^\//,"").split("/").filter(Boolean);
+if(segs.length&&/\.(html?|htm)$/i.test(segs[segs.length-1]))segs.pop();
+var path=segs.join("/");var idx=-1;for(var i=segs.length;i>=1;i--){idx=STORY_ORDER.indexOf(segs.slice(0,i).join("/"));if(idx>=0)break;}
+var back=document.getElementById("back-link");var home=document.getElementById("home-link");var next=document.getElementById("next-link");
+var prefix="";for(var i=0;i<segs.length;i++)prefix+="../";
+if(back&&idx>0){back.href=prefix+STORY_ORDER[idx-1]+"/";}else if(back){back.style.display="none";}
+if(home)home.href=prefix+"index.html";
+if(next&&idx>=0&&idx<STORY_ORDER.length-1){next.href=prefix+STORY_ORDER[idx+1]+"/";}else if(next){next.style.display="none";}
+})();
+</script>
+
+</body>
+</HTML>

@@ -1,0 +1,21 @@
+var STORY_ORDER=[
+  "shut_the_door/accideknt","shut_the_door/beverely_hillbillies","shut_the_door/bio","shut_the_door/birdie",
+  "shut_the_door/car_alarms","shut_the_door/chili","shut_the_door/churros","shut_the_door/clogging",
+  "shut_the_door/clown_names","shut_the_door/email_to_wildomar","shut_the_door/father_amco","shut_the_door/fun_ed",
+  "shut_the_door/gibberish","shut_the_door/helmet_safety","shut_the_door/icecream_sandwich","shut_the_door/inner_voice",
+  "shut_the_door/little_known_facts","shut_the_door/lunch","shut_the_door/mr_rogers","shut_the_door/pickup_line",
+  "shut_the_door/price_is_right","shut_the_door/restroom","shut_the_door/toenails","shut_the_door/tribute_to_service",
+  "shut_the_door/tuxedo","shut_the_door/untitled","shut_the_door/venture_capitalists","shut_the_door/you_are_pretty",
+  "angry_pancake/bio","angry_pancake/asspants","angry_pancake/belt_buckles","angry_pancake/bucket_of_clams",
+  "angry_pancake/cats_and_things","angry_pancake/for_you_father","angry_pancake/fruit_snack_jubilee","angry_pancake/golden_head",
+  "angry_pancake/goodbye_esther","angry_pancake/jim_jim","angry_pancake/lick_my_brain","angry_pancake/looking_out_my_window",
+  "angry_pancake/love_biscuits","angry_pancake/magic_shoes","angry_pancake/monkey","angry_pancake/my_cocknuts",
+  "angry_pancake/pinata","angry_pancake/snapshot","angry_pancake/the_clipper",
+  "effeminate_monkey/bio","effeminate_monkey/amy_monkey_midget","effeminate_monkey/benefits_meeting","effeminate_monkey/big-time_harry",
+  "effeminate_monkey/charley_the_pony","effeminate_monkey/father_amco","effeminate_monkey/interesting_story",
+  "effeminate_monkey/ltca_citibank_earthlink","effeminate_monkey/ltca_citibank_florida","effeminate_monkey/ltca_citibank_hot_dog",
+  "effeminate_monkey/ltca_citibank_panchos","effeminate_monkey/ltca_citibank_president","effeminate_monkey/ltca_citibank_rascal",
+  "effeminate_monkey/ltca_citibank_thanksgiving","effeminate_monkey/ltca_wired","effeminate_monkey/me_and_rexie_playmate",
+  "effeminate_monkey/me_and_rexie_thanksgiving","effeminate_monkey/me_and_rexie_thunderbird","effeminate_monkey/my_kid_brother",
+  "effeminate_monkey/phenomenal_man","effeminate_monkey/probe","effeminate_monkey/slimpy"
+];

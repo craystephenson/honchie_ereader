@@ -1,0 +1,9 @@
+{
+  "name": "honchie-e-reader",
+  "version": "1.0.0",
+  "description": "Honchie Old School - static site viewer",
+  "scripts": {
+    "start": "npx http-server -p 8080 -c-1",
+    "serve": "npx http-server -p 8080 -c-1"
+  }
+}

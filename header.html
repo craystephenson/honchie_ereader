@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Honchie Stories</title>
+  <base target="main">
+  <script>
+  function jump(menu) {
+    var ref = menu.choice.options[menu.choice.selectedIndex].value;
+    if (ref === "") return;
+    var splitc = ref.lastIndexOf("*");
+    var loc = ref;
+    var target = "_self";
+    if (splitc !== -1) {
+      loc = ref.substring(0, splitc);
+      target = ref.substring(splitc + 1, 1000);
+    }
+    var lowtarget = target.toLowerCase();
+    if (lowtarget === "_self") {
+      parent.frames["main"].location = loc;
+    } else if (lowtarget === "_top") {
+      top.location = loc;
+    } else if (lowtarget === "_blank") {
+      window.open(loc);
+    } else if (lowtarget === "_parent") {
+      parent.location = loc;
+    } else {
+      parent.frames[target].location = loc;
+    }
+  }
+  </script>
+</head>
+<body bgcolor="#FFFFFF" style="text-align: center; margin: 0; padding: 10px;">
+
+  <table border="0" width="100%" style="max-width: 900px; margin: 0 auto;">
+    <tr>
+      <td align="center">
+        <a href="default.html" target="main">
+          <img border="0" src="honchie_plain.jpg" width="150" height="38" alt="Honchie">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="padding-top: 15px;">
+        <font face="Arial" size="2">
+          <form onsubmit="return false;">
+            <select name="choice" size="1" onchange="jump(this.form)">
+              <option value="">-- Select a story --</option>
+              <optgroup label="Shut The Door! Shut the Door!">
+                <option value="shut_the_door/bio/">Bio</option>
+                <option value="shut_the_door/accideknt/">Accideknt</option>
+                <option value="shut_the_door/beverely_hillbillies/">Beverely Hillbillies</option>
+                <option value="shut_the_door/birdie/">Birdie</option>
+                <option value="shut_the_door/car_alarms/">Car Alarms</option>
+                <option value="shut_the_door/chili/">Chili</option>
+                <option value="shut_the_door/churros/">Churros</option>
+                <option value="shut_the_door/clogging/">Clogging</option>
+                <option value="shut_the_door/clown_names/">Clown Names</option>
+                <option value="shut_the_door/email_to_wildomar/">Email to Wildomar</option>
+                <option value="shut_the_door/father_amco/">Father Amco</option>
+                <option value="shut_the_door/fun_ed/">Fun Ed</option>
+                <option value="shut_the_door/gibberish/">Gibberish</option>
+                <option value="shut_the_door/helmet_safety/">Helmet Safety</option>
+                <option value="shut_the_door/icecream_sandwich/">Ice Cream Sandwich</option>
+                <option value="shut_the_door/inner_voice/">Inner Voice</option>
+                <option value="shut_the_door/little_known_facts/">Little Known Facts</option>
+                <option value="shut_the_door/lunch/">Lunch</option>
+                <option value="shut_the_door/mr_rogers/">Mr. Rogers</option>
+                <option value="shut_the_door/pickup_line/">Pickup Line</option>
+                <option value="shut_the_door/price_is_right/">Price is Right</option>
+                <option value="shut_the_door/restroom/">Restroom</option>
+                <option value="shut_the_door/toenails/">Toenails</option>
+                <option value="shut_the_door/tribute_to_service/">Tribute to Service</option>
+                <option value="shut_the_door/tuxedo/">Tuxedo</option>
+                <option value="shut_the_door/untitled/">Untitled</option>
+                <option value="shut_the_door/venture_capitalists/">Venture Capitalists</option>
+                <option value="shut_the_door/you_are_pretty/">You Are Pretty</option>
+              </optgroup>
+              <optgroup label="The Angry Pancake">
+                <option value="angry_pancake/bio/">Bio</option>
+                <option value="angry_pancake/asspants/">And I Shall Wear My Asspants</option>
+                <option value="angry_pancake/belt_buckles/">Belt Buckles and Fruit Pies</option>
+                <option value="angry_pancake/bucket_of_clams/">Bucket of Clams</option>
+                <option value="angry_pancake/cats_and_things/">Cats and Things</option>
+                <option value="angry_pancake/for_you_father/">For You Father</option>
+                <option value="angry_pancake/fruit_snack_jubilee/">Fruit Snack Jubilee</option>
+                <option value="angry_pancake/golden_head/">The Woman with the Golden Head</option>
+                <option value="angry_pancake/goodbye_esther/">Goodbye, Esther</option>
+                <option value="angry_pancake/jim_jim/">Jim Jim</option>
+                <option value="angry_pancake/lick_my_brain/">I Lick My Brain in Silence</option>
+                <option value="angry_pancake/looking_out_my_window/">Looking Out My Window</option>
+                <option value="angry_pancake/love_biscuits/">Love Biscuits</option>
+                <option value="angry_pancake/magic_shoes/">Magic Shoes</option>
+                <option value="angry_pancake/monkey/">Monkey</option>
+                <option value="angry_pancake/my_cocknuts/">My Cocknuts</option>
+                <option value="angry_pancake/the_clipper/">The Clipper</option>
+              </optgroup>
+              <optgroup label="Effeminate Monkey">
+                <option value="effeminate_monkey/bio/">Bio</option>
+                <option value="effeminate_monkey/amy_monkey_midget/">Amy Monkey Midget</option>
+                <option value="effeminate_monkey/benefits_meeting/">Benefits Meeting</option>
+                <option value="effeminate_monkey/big-time_harry/">Big-Time Harry</option>
+                <option value="effeminate_monkey/charley_the_pony/">Charley the Pony</option>
+                <option value="effeminate_monkey/father_amco/">Father Amco</option>
+                <option value="effeminate_monkey/interesting_story/">Interesting Story</option>
+                <option value="effeminate_monkey/ltca_citibank_earthlink/">LTCA Citibank Earthlink</option>
+                <option value="effeminate_monkey/ltca_citibank_florida/">LTCA Citibank Florida</option>
+                <option value="effeminate_monkey/ltca_citibank_hot_dog/">LTCA Citibank Hot Dog</option>
+                <option value="effeminate_monkey/ltca_citibank_panchos/">LTCA Citibank Panchos</option>
+                <option value="effeminate_monkey/ltca_citibank_president/">LTCA Citibank President</option>
+                <option value="effeminate_monkey/ltca_citibank_rascal/">LTCA Citibank Rascal</option>
+                <option value="effeminate_monkey/ltca_citibank_thanksgiving/">LTCA Citibank Thanksgiving</option>
+                <option value="effeminate_monkey/ltca_wired/">LTCA Wired</option>
+                <option value="effeminate_monkey/me_and_rexie_playmate/">Me and Rexie Playmate</option>
+                <option value="effeminate_monkey/me_and_rexie_thanksgiving/">Me and Rexie Thanksgiving</option>
+                <option value="effeminate_monkey/me_and_rexie_thunderbird/">Me and Rexie Thunderbird</option>
+                <option value="effeminate_monkey/my_kid_brother/">My Kid Brother</option>
+                <option value="effeminate_monkey/phenomenal_man/">Phenomenal Man</option>
+                <option value="effeminate_monkey/probe/">Probe</option>
+                <option value="effeminate_monkey/slimpy/">Slimpy</option>
+              </optgroup>
+            </select>
+          </form>
+        </font>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
