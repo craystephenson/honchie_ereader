@@ -57,10 +57,11 @@
     function goToStory(selectEl) {
       var url = selectEl.value;
       if (url) {
+        var abs = url.startsWith('/') ? url : '/' + url;
         if (typeof parent !== 'undefined' && parent.frames && parent.frames['main']) {
-          parent.frames['main'].location = url;
+          parent.frames['main'].location = abs;
         } else {
-          window.location = url;
+          window.location = abs;
         }
       }
     }

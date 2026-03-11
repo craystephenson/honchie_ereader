@@ -63,13 +63,13 @@
   <script>
     function goToStory(selectEl) {
       var url = selectEl.value;
-      if (url) window.location = url;
+      if (url) window.location = (url.startsWith('/') ? url : '/' + url);
     }
   </script>
 </head>
 <body>
   <header class="site-header">
-    <a href="index.html"><img src="honchie_plain.jpg" alt="Honchie" width="150" height="38"></a>
+    <a href="/"><img src="honchie_plain.jpg" alt="Honchie" width="150" height="38"></a>
   </header>
   <div class="writers">
     <!-- The Angry Pancake -->

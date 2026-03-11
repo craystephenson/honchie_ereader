@@ -34,6 +34,8 @@ btn.textContent="⏹ Stop";window.speechSynthesis.speak(u);};});
   </tr>
 </table>
 
+<p id="tts-control" style="text-align:left; margin-bottom:1em;"><button id="tts-btn">Read it, jackass</button></p>
+
 <script>
 document.addEventListener("DOMContentLoaded",function(){var btn=document.getElementById("tts-btn");if(!btn)return;btn.onclick=function(){
 if(window.speechSynthesis.speaking){window.speechSynthesis.cancel();btn.textContent="Read it, jackass";return;}
@@ -69,7 +71,6 @@ btn.textContent="⏹ Stop";window.speechSynthesis.speak(u);};});
     </table>
     </div><div align="left">
 
-<p id="tts-control" style="text-align:left; margin-bottom:1em;"><button id="tts-btn">Read it, jackass</button></p>
 <table border="0" width="442" height="123">
       <tr>
         <td width="373" valign="top" height="119"><small>&nbsp;&nbsp;&nbsp;&nbsp; Linda felt good

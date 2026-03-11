@@ -15,17 +15,18 @@
       loc = ref.substring(0, splitc);
       target = ref.substring(splitc + 1, 1000);
     }
+    var abs = loc.startsWith("/") ? loc : "/" + loc;
     var lowtarget = target.toLowerCase();
     if (lowtarget === "_self") {
-      parent.frames["main"].location = loc;
+      parent.frames["main"].location = abs;
     } else if (lowtarget === "_top") {
-      top.location = loc;
+      top.location = abs;
     } else if (lowtarget === "_blank") {
-      window.open(loc);
+      window.open(abs);
     } else if (lowtarget === "_parent") {
-      parent.location = loc;
+      parent.location = abs;
     } else {
-      parent.frames[target].location = loc;
+      parent.frames[target].location = abs;
     }
   }
   </script>
